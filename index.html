@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML học thẻ Colspan and Rowspan</title>
+</head>
+<body>
+    <H1 style="color: blueviolet;">HTML học thẻ Colspan and Rowspan</H1>
+    <P>Tác giả : Nguyễn Van A </P>
+     <P>Ngày tạo : 20/06/2024 </P>
+     <P style="color: blue;"><i><b>Tốc độ trung bình các con vật bảng 1 </b></i> </P>
+    <table>
+        <thead>
+            <tr>
+                <th colspan="2">Tốc độ trung bình của các con vật</th>
+            </tr>
+            <tr>
+                <th>Con vật</th>
+                <th>Tốc độ (km/h)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Chó sói</td>
+                <td>50 km/h</td>
+            </tr>
+            <tr>
+                <td>Ngựa</td>
+                <td>70 km/h</td>    
+            </tr>
+            <tr>
+                <td>
+                    Sơn dương
+                </td>
+                <td>50 km/h</td>
+            </tr>
+            <tr>
+                <td>Thỏ</td>
+                <td>49 km/h</td>
+            </tr>    
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="2">Tốc độ trung bình của con vật là 52 km/h</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <P><i><b>Quần áo bảng 2  </b></i> </P>
+
+
+    <table>
+        <thead>
+            <tr>
+                <th>Tên sản phẩm </th>
+                <th colspan="2">Mô tả</th>
+            </tr>
+            
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2">Áo phông</td>
+                <td>Chất liệu</td>
+                <td>Bạc</td>
+            </tr>
+            <tr>
+                <td>Kích thước</td>
+                <td>M,L,XL</td>
+            </tr>
+            <tr>
+                <td>
+                    Quần jean
+                </td>
+                <td colspan="2">Quần jean cao cấp dễ phối đồ</td>
+            </tr>
+        </tbody>
+
+
+        
+    </table>
+
+    <!-- Có thể dùng emmet  tbody>tr*3>td*3 -->
+</body>
+</html>
